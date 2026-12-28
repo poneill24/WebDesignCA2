@@ -1,17 +1,7 @@
 // For the tour slides, we create an array of objects (areas), with its attributes
 // we do this creating an array of objects
 
-// Four objects as there is four areas to look at in the gym
-
-
-
-/****************************************************************************************
- * 
- * 	DONT FORGET TO ADD APROPRIATE ALT TEXT FOR EACH IMAGES AND APPROPRIATE DESCRIPTION
- * 
- * 
- * 
- * *************************************************************************************/
+// Five objects as there is five areas to look at in the gym
 const stops = [
 
 	{
@@ -77,6 +67,12 @@ function showStop(index){
 	// Disable the previous or next button with a boolean value if its at the beginning or end of the array
 	prevButton.disabled = (current === 0);
 	nextButton.disabled = (current === stops.length - 1);
+
+	//Highlight current stop name
+	const links = tourList.querySelectorAll(".tour-link");
+	for (let i = 0; i < links.length; i++) {
+		links[i].classList.toggle("current-stop", i === current);
+	}
 }
 
 // when click run the function.
@@ -103,7 +99,7 @@ for (let i = 0; i < stops.length; i++) {
 	button.addEventListener("click", function () {
 		showStop(i);
 	});
-	
+
 	item.appendChild(button);
 	tourList.appendChild(item);
 }
