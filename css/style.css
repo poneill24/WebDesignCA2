@@ -46,16 +46,30 @@ Navigation bar
 }
 
 .hero {
-  padding: 6rem 0;
+  padding: 8rem 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("../images/Hero.avif");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
+
+.hero p {
+  color: #ffffff;
+}
+
 
 .hero h1 {
   color: var(--orange);
   font-size: 3.5rem;
 }
 
-.hero p {
-  max-width: 32rem;
+/* Media query for hero imagge in main page */
+
+@media (max-width: 767.98px) {
+  .hero {
+    padding: 5rem 0;
+    background-attachment: scroll;
+  }
 }
 
 /***************************
@@ -110,18 +124,19 @@ Main area Home Page and footer
   overflow: hidden;
 }
 
-.card-img-placeholder {
-  height: 180px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: var(--black);
-  color: #aaaaaa;
+.fitting-img{
+  height:180px;
+  object-fit: cover;
 }
 
 .site-footer {
   padding: 2.5rem 0;
   background-color: var(--black);
+}
+
+.why-title {
+  color: #f5f1ea;  
+  font-size: 1.25rem;
 }
 
 /******************************
@@ -175,4 +190,40 @@ CSS for the other pages, smaller header than main page
 .tour-link:hover {
   color: #ffffff;
   text-decoration: underline;
+}
+
+.tour-link.current-stop {
+  color: var(--orange);  
+  font-weight: bold;
+}
+
+/*******************************
+ 
+ Workout Page
+
+*******************************/
+
+.exercise-img {
+  height: 160px;
+  object-fit: contain;
+  background-color: #ffffff;
+}
+
+.facility-card {
+  color: var(--warm-white);
+}
+
+
+.added-button,
+.added-button:disabled {
+  background-color: var(--orange);
+  color: var(--black);
+  opacity: 1;
+}
+
+.plan-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  background-color: #ffffff;
 }
