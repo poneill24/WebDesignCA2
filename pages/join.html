@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		
+		<title> 
+			Become a member| KINETIC
+		</title>  
+
+		<!-- DESCRIPTION SHOULD MATCH THE PAGE , TO BE FIXED -->
+		<meta name="description" content="KINETIC, a gym offering strength training, cardio, swimming pool and spa areas. Build your own workout and book a tour!">
+
+		
+		<!-- CSS Bootstrap -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+		<!-- General CSS -->
+		<link rel ="stylesheet" href="../css/style.css"/>
+
+		<!-- JavaScript -->
+		<!-- defer attribute loads the script parallel to the website optimisation -->
+		<script src="../javascript/script.js" defer> </script>
+	</head>
+
+	<body class ="joinPage">
+		<!-- Navigation Bar -->
+		<header>
+			<nav class="navbar navbar-expand-md navbar-dark">
+			  	<div class="container">
+			    	<a class="navbar-brand" href="../index.html">KINETIC</a>
+
+			    	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+			      		<span class="navbar-toggler-icon"></span>
+			    	</button>
+
+			    	<div class="collapse navbar-collapse" id="mainMenu">
+				      	<ul class="navbar-nav ms-auto">
+				        	<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="explore.html">Explore the gym</a></li>
+				        	<li class="nav-item"><a class="nav-link active" aria-current="page" href="workout.html">Build your workout</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="contact.html">Join us</a></li>
+                            <!-- add join and classes here-->
+				      	</ul>	
+			  		</div>
+			  	</div>	
+			</nav>
+		</header>
+		<main>
+			<section class="page-header">
+				<div class="container">
+					<h1>Sign up</h1>
+					<h2>Choose the membership that's right for you</h2>
+				</div>
+			</section>
+
+			<section class = "joinForm">
+				<h2>Your details</h2>
+				<form id="joinForm">
+					<label for="name">Enter your name</label><br>
+						<input type="text" id ="name" name="name"><br>
+					<label for="email">Enter your email address</label>
+						<input type="email" id="email" name ="email"><br>
+		
+					<label for ="selectedMembership">Membership</label>
+						<input type="text" id = "selectedMembership" placeholder="Click a membership below" readonly>
+						
+					<label for="months"> How many months would you like to sign up for? </label>
+						<p>Miniumum 1 month, maxium 12 months</p>
+						<input type="number" id="memMonth" name ="months" min="1" max = "12" required placeholder="Select months">
+						<p>We offer a discount of 10% if you pay for 12 months up front!</p> 
+					<button type="button" class="btn btn-line btn-sm"> Join now</button>
+
+					</form>
+				<p id="totalPrice"></p>
+				<p id="joinMessage"></p>
+			</section>
+			<p>All prices are per month per adult.</p>
+			<section class ="memberships">
+				
+				<div id="allaccess" class="memcard">
+					<h4 class="memtitle">All Access (Most Popular)</h4>
+					<img id ="allimg" class = "memimg" src="../images/memberships/membership-all-access.svg">
+					<p>Best for members who want to fully experiance all the benefits of our club!</p>
+					<p>Gym, pool, sauna, steam room, unlimited classes and 2 guest passes a month</p>
+					<p class = "price">€69 per month</p>
+				</div>	
+				<div id="swimonly" class="memcard">
+					<h4 class="memtitle">Swim Only</h4>
+					<img id ="swimimg" class = "memimg" src="../images/memberships/membership-swim-only.svg">
+					<p>Lane swimmers rejoice!</p>
+					<p> Unlimited access to the pool, sauna, jaccuzi and steam room</p>
+					<p class = "price"> €32 per month </p>
+				</div>
+				<div id="offpeak" class="memcard">
+					<h4 class="memtitle">Off-Peak</h4>
+					<img id ="offpeackimg" class = "memimg" src="../images/memberships/membership-off-peak.svg">
+					<p>Best for Flexible schedules</p>
+					<p>Full access to gym and pool, weekdays 9:00–16:00 and all weekend. Classes are not included</p>
+					<p class = "price">€35 per month</p>
+				</div>
+				<div id="gymonly" class="memcard">
+					<h4 class="memtitle">Gym only</h4>
+					<img id ="gymonlyimg" class = "memimg" src="../images/memberships/membership-gym-only.svg">
+					<p>Best for Independant training</p>
+					<p>Full access to gym floor and a free induction. Classes and access to the pool are not included</p>
+					<p class = "price"> €39 per month</p>
+				</div>
+				<div id="classesonly" class="memcard">
+					<h4 class="memtitle">Classes Only</h4>
+					<img id ="classonlyimg" class = "memimg" src="../images/memberships/membership-classes-only.svg">
+					<p>Best for members who want to train as a group</p>
+					<p>Unlimited classes, including pool classes. Access to the gym floor is not included</p>
+					<p class = "price">€45 per month</p>
+				</div>
+				<div id="student" class="memcard">
+					<h4 class="memtitle">Student</h4>
+					<img id ="studimg" class = "memimg" src="../images/memberships/membership-student.svg">
+					<p>Best for Full-time students</p>
+					<p>Gym, pool and all classes with valid student ID</p>
+					<p class = "price">€45 per month</p>
+				</div>
+				<div id="gympool" class="memcard">
+					<h4 class="memtitle">Gym + Pool</h4>
+					<img id ="gymandpoolimg" class = "memimg" src="../images/memberships/membership-gym-pool.svg">
+					<p>Best for members who enjoy a swim or a steam after their weights session!</p>
+					<p>Gym floor, pool, sauna and steam room</p>
+					<p class = "price">€52 per month</p>
+				</div>
+				<div id="gymclass" class="memcard">
+					<h4 class="memtitle">Gym + Classes</h4>
+					<img id ="gymclassimg" class = "memimg" src="../images/memberships/membership-gym-classes.svg">
+					<p>Best for mebers who like to mix independant training with classes!</p>
+					<p>Gym floor and unlimited classes</p>
+					<p class = "price">€59 per month</p>
+				</div>
+			</section>
+			<section class = "memfaqs">
+				<H2> FAQs</H2>
+				<p class ="question"> What does my membership include?</p>
+				<p class="answer">Your membership will include your selection as well as free Wi-Fi, lockers, showers and parking.</p>
+				<p class ="question"> Is there a joining fee? </p>
+				<p class= "answer"> Yes, a one-off €20, which covers your access card and setup.</p>
+				<p class ="question"> Am I tied into a contract?</p>
+				<p class= "answer"> No. Memberships run month to month, and you can cancel with 30 days' notice.</p>
+				<p class ="question"> Can I change my plan?</p>
+				<p class= "answer">Yes. Changes take effect from your next billing date.</p>
+				<p class ="question">Can I freeze my membership?</p>
+				<p class= "answer">Yes, for up to three months in any 12-month period. </p>
+				<p class ="question">What is the minimum age? </p>
+				<p class= "answer">Members must be 16 or over. Under-18s need a parent or guardian to sign up with them.</p>
+			</section>
+
+			
+		</main>
+		<!-- Footer Area -->
+		<footer class="site-footer">
+			<div class="container">
+				<p class="mb-1">Opening hours: Mon - Fri  6:45am - 11:00pm , Sat -Sun 7:30am - 10:00pm </p>
+				<p class="mb-1">Address: Somewhere in your heart Phone: 083083083 Email: kineticDublin@k-gym.com</p>
+				<p class="mb-1">KINETIC cool as it is, is a fictional gym for educational purposes.</p>
+			</div>
+		</footer>
+		
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="../javascript/join.js"></script>
+	</body>
+	
+</html>
