@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		
+		<title> 
+			Book a Class | KINETIC
+		</title>  
+
+		<!-- DESCRIPTION SHOULD MATCH THE PAGE , TO BE FIXED -->
+		<meta name="description" content="KINETIC, a gym offering strength training, cardio, swimming pool and spa areas. Build your own workout and book a tour!">
+
+		
+		<!-- CSS Bootstrap -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+		<!-- General CSS -->
+		<link rel ="stylesheet" href="../css/style.css"/>
+
+		<!-- JavaScript -->
+		<!-- defer attribute loads the script parallel to the website optimisation -->
+		<script src="../javascript/script.js" defer> </script>
+	</head>
+
+	<body class ="classpage">
+		<!-- Navigation Bar -->
+		<header>
+			<nav class="navbar navbar-expand-md navbar-dark">
+			  	<div class="container">
+			    	<a class="navbar-brand" href="../index.html">KINETIC</a>
+
+			    	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+			      		<span class="navbar-toggler-icon"></span>
+			    	</button>
+
+			    	<div class="collapse navbar-collapse" id="mainMenu">
+				      	<ul class="navbar-nav ms-auto">
+				        	<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="explore.html">Explore the gym</a></li>
+				        	<li class="nav-item"><a class="nav-link active" aria-current="page" href="workout.html">Build your workout</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="contact.html">Join us</a></li>
+                            <!-- add join and classes here-->
+				      	</ul>	
+			  		</div>
+			  	</div>	
+			</nav>
+		</header>
+
+		<!-- classes to be filled below -->
+		<main>
+			<section class="page-header">
+				<div class="container">
+					<h1>Select your class from below</h1>
+					<p>Proper intro needed here</p>
+				</div>
+			</section>
+			<section class = "section section-alt">
+				<div class="container">
+					<div class="classFilter" data-filter="level">
+						<h2>Choose your level</h2>
+						<button type="button" class="btn btn-line active" data-value="all">All levels</button>
+						<button type="button" class="btn btn-line" data-value="Beginner">Beginner</button>
+						<button type="button" class="btn btn-line" data-value="Intermediate">Intermediate</button>
+					</div>
+				</div>
+
+			</section>
+			<section class = "section section-alt">
+				<div class="container">
+				<div class="classFilter" data-filter="intensity">
+					<h2>Choose your intensity</h2>
+						<button type="button" class="btn btn-line active" data-value="Any intensity"> Any intensity</option>
+						<button type="button" class="btn btn-line" data-value="Low Intensity"> Low Intensity</option>
+						<button type ="button" class="btn btn-line" data-value="Medium Intensity"> Medium Intensity </option>
+						<button type = "button" class="btn btn-line" data-value="High Intensity"> High Intensity </option>
+					</div>
+				</div>
+			</section>
+			<section class = "section section-alt">
+			<div class="container">
+				<div class="classFilter" data-filter="trainer">
+				<h2>Choose your trainer</h2>
+					<button type="button" class="btn btn-line active" data-value="all"> Any trainer</option>
+					<button type="button" class="btn btn-line" data-value="Aoife">Aoife</option>
+					<button type="button" class="btn btn-line" data-value="Marcus">Marcus</option>
+					<button type="button" class="btn btn-line" data-value="Niamh">Niamh</option>
+					<button type="button" class="btn btn-line" data-value="Priya">Priya</option>
+					<button type="button" class="btn btn-line" data-value="Elena">Elena</option>
+					<button type="button" class="btn btn-line" data-value="Tom"> Tom</option>
+					<button type="button" class="btn btn-line" data-value="Grace">Grace</option>
+				</div>			
+			</div>
+			</section>
+
+			<div class ="reset">
+				<button type="button" id="resetButton" class="btn btn-line btn-sm">Reset all filters</button>
+				</div>
+			
+			
+
+			<section class = "booking">
+				<form id = "bookingForm">
+					<label for = "Selected Class">Class</label>
+						<input type ="text" id ="selectedClass" placeholder="Click a class below" readonly>
+					<label for = "name">Name</label>
+						<input type ="text" id = "name" name = "name" required>
+					<label for="email">Email</label>
+						<input type = "email" id = "email" name =email required>
+					<button type="submit"> Book Now</button>
+				</form>
+			<p id = "bookingMessage"></p>
+
+			</section>
+			<section class ="classes">
+				<div id ="spin" class="classcard">
+					<h4 class = "classtitle">SPIN</h4>
+					<img id ="spinimg" class = "classimg" src="../images/classes/class-spin.svg"></img>
+					<p>Climb, sprint and recover to a high-energy playlist. You control the resistance, so you set the pace.</p>
+					<p>Mon and Wed 6:30, Thu 18:00</p>
+					<p>45 Mins</p>
+					<p class="level"> All Levels</p>
+					<p class ="intensity">High Intensity</p>
+					<p>Cycle Studio</p>
+					<p class = "trainer">Aoife</p>
+					<p>20 spaces</p>
+					<p>Bring water and towel</p>
+				</div>
+				<div id ="hiit" class="classcard">
+					<h4 class = "classtitle">HIIT Express</h4>
+					<img id ="hiitimg" class = "classimg" src="../images/classes/class-hiit-express.svg"></img>
+					<p>Short bursts of hard work with quick recoveries, for a full-body session that fits into a busy day.</p>
+					<p>Tue and Thu 7:00, Fri 17:30</p>
+					<p>30 Mins</p>
+					<p class="level">Intermediate</p>
+					<p class ="intensity">High Intensity</p>
+					<p>Studio 1</p>
+					<p class = "trainer">Marcus</p>
+					<p>18 Apaces</p>
+					<p>Bring water and a towel</p>
+				</div>
+				<div id ="barbell" class="classcard">
+					<h4 class = "classtitle">Barbell Conditioning</h4>
+					<img id ="barbellimg" class = "classimg" src="../images/classes/class-barbell-conditioning.svg"></img>					<p>Light to moderate weights and high reps, set to music. Works every major muscle group.</p>
+					<p>Mon and Wed 18:00, Sat 10:00</p>
+					<p>50 min</p>
+					<p class="level">All Levels</p>
+					<p class ="intensity">Medium Intensity</p>
+					<p>Studio 1</p>
+					<p class = "trainer">Niamh</p>
+					<p>20 spaces</p>
+					<p>Bring water and a towel</p>
+				</div>
+				<div id ="yoga" class="classcard">
+					<h4 class = "classtitle">Yoga Flow</h4>
+					<img id ="yogaimg" class = "classimg" src="../images/classes/class-yoga-flow.svg"></img>
+					<p>Link breath and movement through a steady sequence that builds strength, balance and flexibility.</p>
+					<p>Tue 19:00, Sun 10:00</p>
+					<p>60 mins</p>
+					<p class="level">All Levels</p>
+					<p class ="intensity">Low Intensity</p>
+					<p>Studio 2</p>
+					<p class = "trainer">Priya</p>
+					<p>16 spaces</p>
+					<p>Bring a mat or borrow one of ours</p>
+				</div>
+				<div id ="pilates" class="classcard">
+					<h4 class = "classtitle">Pilates</h4>
+					<img id ="pilimg" class = "classimg" src="../images/classes/class-pilates.svg"></img>
+					<p>Controlled, precise mat work focused on core strength, posture and stability.</p>
+					<p>Mon 19:00, Thu 10:00</p>
+					<p>50 mins</p>
+					<p class="level">Beginner</p>
+					<p class ="intensity">Low Intensity</p>
+					<p>Studio 2</p>
+					<p class = "trainer">Elena</p>
+					<p>16 spaces</p>
+					<p>Bring grip socks (if you have them!)</p>
+				</div>
+				<div id ="boxing" class="classcard">
+					<h4 class = "classtitle">Boxing Fitness</h4>
+					<img id ="boximg" class = "classimg" src="../images/classes/class-boxing-fitness.svg"></img>
+					<p>Pad work, bag combinations and conditioning drills. No sparring and no experience needed.</p>
+					<p>Tue and Thu 18:00</p>
+					<p>45 mins</p>
+					<p class="level">All Levels</p>
+					<p class ="intensity">High Intensity</p>
+					<p>Studio 1</p>
+					<p class = "trainer">Marcus</p>
+					<p>16 spaces</p>
+					<p>Bring hand wraps. Gloves will be provided but members are welcome to bring their own</p>
+				</div>
+				<div id ="strength" class="classcard">
+					<h4 class = "classtitle">Strength Foundations</h4>
+					<img id ="stringthimg" class = "classimg" src="../images/classes/class-strength-foundations.svg"></img>
+					<p>Learn to squat, hinge, press and pull with good technique, in a small coached group.</p>
+					<p>Wed 19:00, Sat 9:00</p>
+					<p>60 mins</p>
+					<p class="level">Beginner</p>
+					<p class ="intensity">Medium Intensity</p>
+					<p>Gym floor</p>
+					<p class = "trainer">Tom</p>
+					<p>10 spaces</p>
+					<p>Bring flat soled shoes</p>
+				</div>
+				<div id ="aqua" class="classcard">
+					<h4 class = "classtitle">AquaFit</h4>
+					<img id ="aquaimg" class = "classimg" src="../images/classes/class-aqua-fit.svg"></img>
+					<p>A low-impact workout that uses the water for resistance and is easier on your joints.</p>
+					<p>Tue and Fri 10:00</p>
+					<p>40 mins</p>
+					<p class="level">All Levels</p>
+					<p class ="intensity">Medium Intensity</p>
+					<p>Pool</p>
+					<p class = "trainer">Grace</p>
+					<p>20 Spaces</p>
+					<p>Bring Swimwear, cap and towel</p>
+				</div>
+				<div id ="swim" class="classcard">
+					<h4 class = "classtitle">Swim Technique</h4>
+					<img id ="swimimg" class = "classimg" src="../images/classes/class-swim-technique.svg"></img>
+					<p>Improve your stroke, breathing and efficiency with poolside coaching. You should be able to swim 25 metres unaided.</p>
+					<p>Wed 19:30, Sun 9:00</p>
+					<p>45 mins</p>
+					<p class="level">Intermediate</p>
+					<p class ="intensity">Medium Intensity</p>
+					<p>Pool</p>
+					<p class = "trainer">Grace</p>
+					<p>10 Spaces</p>
+					<p>Bring Swimwear, cap and goggles</p>
+				</div>
+				<div id ="dance" class="classcard">
+					<h4 class = "classtitle">Dance Fitness</h4>
+					<img id ="dncimg" class = "classimg" src="../images/classes/class-dance-fitness.svg"></img>
+					<p>Easy-to-follow routines to Latin, pop and Afrobeat tracks. Rhythm optional.</p>
+					<p>Wed 19:15, Fri 18:30</p>
+					<p>50 mins</p>
+					<p class="level"> All Levels</p>
+					<p class ="intensity">Medium Intensity</p>
+					<p>Studio 1</p>
+					<p class = "trainer">Elena</p>
+					<p>24 Spaces</p>
+					<p>Bring Water and supportive trainers</p>
+				</div>
+				<div id ="circuits" class="classcard">
+					<h4 class = "classtitle">Circuits</h4>
+					<img id ="circimg" class = "classimg" src="../images/classes/class-circuits.svg"></img>
+					<p> Rotate through strength and cardio stations, with an easier and a harder option at each one. </p>
+					<p>Mon 7:00, Sat 9:00</p>
+					<p>45 mins</p>
+					<p class="level">All Levels</p>
+					<p class ="intensity"> High Intensity</p>
+					<p>Studio 1</p>
+					<p class = "trainer">Niamh</p>
+					<p>18 Spaces</p>
+					<p>Bring Water and a towel</p>
+				</div>
+				<div id ="mobility" class="classcard">
+					<h4 class = "classtitle">Stretch & Mobility</h4>
+					<img id ="mobimg" class = "classimg" src="../images/classes/class-stretch-mobility.svg"></img>
+					<p> Slow, guided stretching to ease stiffness and help you move more freely. Ideal after a hard week. </p>
+					<p>Wed 20:00, Sun 11:30</p>
+					<p>40 mins</p>
+					<p class="level">All Levels</p>
+					<p class ="intensity">Low Intensity</p>
+					<p>Studio 2</p>
+					<p class = "trainer">Priya</p>
+					<p>16 Spaces</p>
+					<p>Comfortable clothing</p>
+				</div>
+
+
+
+
+			</section>
+		</main>
+		<!-- Footer Area -->
+		<footer class="site-footer">
+			<div class="container">
+				<p class="mb-1">Opening hours: Mon - Fri  6:45am - 11:00pm , Sat -Sun 7:30am - 10:00pm </p>
+				<p class="mb-1">Address: Somewhere in your heart Phone: 083083083 Email: kineticDublin@k-gym.com</p>
+				<p class="mb-1">KINETIC cool as it is, is a fictional gym for educational purposes.</p>
+			</div>
+		</footer>
+		
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="../javascript/classes.js"></script>
+	</body>
+	
+</html>
