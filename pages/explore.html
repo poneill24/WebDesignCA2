@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<!--  As a name is funny Ctrl Alt Lift -->
+	
 		<title> 
 			Explore The Gym | KINETIC
 		</title>  
@@ -24,7 +24,7 @@
 	<body>
 		<!-- Navigation Bar -->
 		<header>
-			<nav class="navbar navbar-expand-md navbar-dark">
+			<nav class="navbar navbar-expand-lg navbar-dark">
 			  	<div class="container">
 			    	<a class="navbar-brand" href="../index.html">KINETIC</a>
 
@@ -36,20 +36,22 @@
 				      	<ul class="navbar-nav ms-auto">
 				        	<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
 				        	<li class="nav-item"><a class="nav-link active" aria-current="page" href="explore.html">Explore the gym</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="classes.html">Classes</a></li>
 				        	<li class="nav-item"><a class="nav-link" href="workout.html">Build your workout</a></li>
-				        	<li class="nav-item"><a class="nav-link" href="contact.html">Join us</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="join.html">Join us</a></li>
 				      	</ul>	
 			  		</div>
 			  	</div>	
 			</nav>
 		</header>
 
-		<!-- Explore site to be done -->
+		<!-- Virtual Tour -->
 		<main>
 			<section class="page-header">
 				<div class="container">
 					<h1>Explore our facilities</h1>
-					<p>We do need some proper words here eventually</p>
+					<p>Take a look around before your first visit!</p>
 				</div>
 			</section>	
 
@@ -59,6 +61,7 @@
 
 						<div class="col-12 col-lg-8">
 							<img id="tourImage" class="tour-image" src="../images/Entrance.avif" alt="The gym entrance">
+							<div id="tourInsidePics" class="d-flex flex-wrap gap-2 mt-2"></div>
 							<div class="tour-controls">
 								<button type="button" id="prevButton" class="btn btn-line">Previous</button>
 								<span id="tourCounter">Stop 1 of 5</span>
