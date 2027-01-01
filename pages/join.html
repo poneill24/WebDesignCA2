@@ -36,10 +36,11 @@
 				      	<ul class="navbar-nav ms-auto">
 				        	<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
 				        	<li class="nav-item"><a class="nav-link" href="explore.html">Explore the gym</a></li>
-				        	<li class="nav-item"><a class="nav-link" href="classes.html">Classes</a></li>
-				        	<li class="nav-item"><a class="nav-link" href="workout.html">Build your workout</a></li>
-				        	<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-				        	<li class="nav-item"><a class="nav-link active" aria-current="page" href="join.html">Join us</a></li>
+				        	<li class="nav-item"><a class="nav-link"  href="workout.html">Build your workout</a></li>
+							<li class="nav-item"><a class="nav-link active" aria-current="page" href="join.html">Join us</a></li>
+							<li class="nav-item"><a class="nav-link" href="classes.html">Book a class</a></li>
+							<li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+                            <!-- add join and classes here-->
 				      	</ul>	
 			  		</div>
 			  	</div>	
@@ -54,24 +55,31 @@
 			</section>
 
 			<section class = "joinForm">
-				<h2>Your details</h2>
-				<form id="joinForm">
+				<h4>Complete your details to get a quote</h4>
+				<form id="joinForm" onsubmit="checkForm(event)" novalidate>
 					<label for="name">Enter your name</label><br>
 						<input type="text" id ="name" name="name"><br>
+						<span id="nameError"></span>
+
 					<label for="email">Enter your email address</label>
 						<input type="email" id="email" name ="email"><br>
+						<span id="emailError"></span>
 		
 					<label for ="selectedMembership">Membership</label>
 						<input type="text" id = "selectedMembership" placeholder="Click a membership below" readonly>
-						
+						<span id="membershipError"></span>
+
 					<label for="months"> How many months would you like to sign up for? </label>
 						<p>Miniumum 1 month, maxium 12 months</p>
 						<input type="number" id="memMonth" name ="months" min="1" max = "12" required placeholder="Select months">
+						<span id="monthsError"></span>
+
 						<p>We offer a discount of 10% if you pay for 12 months up front!</p> 
-					<button type="button" class="btn btn-line btn-sm"> Join now</button>
+					<p id="totalPrice"></p>
+						<button type="submit" class="btn btn-line btn-sm"> Join now</button>
 
 					</form>
-				<p id="totalPrice"></p>
+				
 				<p id="joinMessage"></p>
 			</section>
 			<p>All prices are per month per adult.</p>
