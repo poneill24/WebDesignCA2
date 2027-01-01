@@ -348,11 +348,47 @@ input{
   object-fit: contain;
   background-color: #ffffff;
 }
+#bookingForm span{
+  display: block;
+}
 
-/******** Join PAGE *************/
+#bookingForm label{
+  margin-top: 12px;
+  display: block;
+}
+
+#bookingForm input{
+  width: 100%;
+  max-width: 400px;
+  display: block;
+}
+#bookingForm button{
+  margin-top: 16px;
+  display: block
+}
 #bookingMessage{
   color: green;
   font-size: 1.2rem;
   font-weight: bold;
   text-align: center;
+}
+
+/******** Join PAGE *************/
+#joinForm span{
+  display: block;
+}
+
+#joinForm label{
+  margin-top: 12px;
+  display: block;
+}
+
+#joinForm input{
+  width: 100%;
+  max-width: 400px;
+  display: block;
+}
+#joinForm button{
+  margin-top: 16px;
+  display: block
 }

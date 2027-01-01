@@ -1,3 +1,47 @@
+function showError(id, text) {
+    document.getElementById(id).textContent = text;
+    document.getElementById(id).style.color = "red";
+}
+
+function checkJoinForm() {
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const months = Number(document.getElementById("memMonth").value);
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    let isValid = true;
+
+    //clear old messages first
+    showError("nameError", "");
+    showError("emailError", "");
+    showError("membershipError", "");
+    showError("monthsError", "");
+
+    if (name === "") {
+        showError("nameError", "Please enter your name.");
+        isValid = false;
+    }
+
+    if (email === "") {
+        showError("emailError", "Please enter your email.");
+        isValid = false;
+    } else if (!emailPattern.test(email)) {
+        showError("emailError", "Please enter a valid email, e.g. yourname@example.com");
+        isValid = false;
+    }
+
+    if (selectedMem === null) {
+        showError("membershipError", "Please select a membership below.");
+        isValid = false;
+    }
+
+    if (!Number.isInteger(months) || months < 1 || months > 12) {
+        showError("monthsError", "Please enter a whole number of months from 1 to 12.");
+        isValid = false;
+    }
+
+    return isValid;
+}
+
 
 
 // pulls selected card into selected membership field.
@@ -21,6 +65,8 @@ membership.forEach(exp => {
 const monthInput= document.querySelector('#memMonth');
 const totalPrice =document.querySelector('#totalPrice'); 
 
+let total = 0;
+
 
 
 function getPrice () {
@@ -33,16 +79,22 @@ function getPrice () {
 
     const priceText = selectedMem.querySelector('.price'); //price on the chosen card
     const price = Number(priceText.textContent.replace(/[^0-9.]/g, ''));
-    let total = price * months;
+    
+    const subtotal = price * months;
+    const discount = months === 12 ? subtotal *0.1:0;
+    const joiningFee = 20;
+    total = subtotal - discount + joiningFee
 
-
-    if (months === 12){
-        total=total*.9;
+    let breakdown = `<p>Membership : €${price.toFixed(2)} x ${months} months = €${subtotal.toFixed(2)}</p>`
+    if (discount >0){
+        breakdown += `<p> 12 month discount (10%): - €${discount.toFixed(2)} </p>`
     }
+    
+    breakdown += `<p> Joining fee: €${joiningFee.toFixed(2)}</p>`;
+    breakdown += `<p> <bold> Total: €${total.toFixed(2)}</bold></p>`
 
-    total = total + 20; //joining fee
 
-    totalPrice.textContent = `Total: €${total.toFixed(2)}`;
+    totalPrice.innerHTML = breakdown;
     }
 
     monthInput.addEventListener('input', getPrice);
@@ -57,12 +109,12 @@ const joinMessage =document.querySelector('#joinMessage')
 joinForm.addEventListener('submit', event => {
     event.preventDefault()
 
-    if (selectedMem === null){
-        joinMessage.textContent = 'Please select a membership.';
+    if (!checkJoinForm()){
+        joinMessage.textContent = '';
         return;
     }
     const name = document.querySelector('#name').value.trim();
-    joinMessage.textContent = `Thanks ${name}, you've joined with ${input.value}! ${totalPrice.textContent}`;
+    joinMessage.textContent = `Thanks ${name}, you've joined with ${input.value}! Your total cost is: ${total.toFixed(2)}. Please see your email for more details`;
 
     joinForm.reset();
     totalPrice.textContent = '';

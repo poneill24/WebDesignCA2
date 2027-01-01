@@ -42,6 +42,43 @@ document.querySelector('#resetButton').addEventListener('click', () =>{
 });
 
 
+function showError(id,text){
+        document.getElementById(id).innerHTML=text;
+        document.getElementById(id).style.color="red";
+    }
+    function checkForm(){
+        let className = document.getElementById("selectedClass").value.trim();
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+
+        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        let isValid = true;
+
+
+        showError("nameError", "");
+        showError("classError","");
+        showError("emailError", "");
+
+        if (className === ""){
+            showError("classError", "Please select a class from below")
+            isValid= false;
+        }
+        if (name === "") {
+                showError("nameError", "Please enter your name.");
+                isValid = false;
+            }
+
+        if (email === "") {
+                showError("emailError", "Please enter your email.");
+                isValid = false;
+            } else if (!emailPattern.test(email)){
+                showError("emailError", "Please enter your valid email, e.g. yourname@example.com");
+                isValid = false;
+            }
+        return isValid;
+    }
+
+
 // click to book
 const classCards = document.querySelectorAll('.classcard');
 const input = document.querySelector('#selectedClass');
@@ -65,8 +102,8 @@ classCards.forEach(exp => {
     bookingForm.addEventListener('submit', event => {
         event.preventDefault();
 
-        if (selectedClass=== null){
-            bookingMessage.textContent= "Please choose a class.";
+        if (!checkForm()) {
+            bookingMessage.textContent = '';
             return;
         }
         
@@ -77,3 +114,6 @@ classCards.forEach(exp => {
         selectedClass.classList.remove('selected');
         selectedClass = null;
     });
+
+
+

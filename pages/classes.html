@@ -38,9 +38,12 @@
 				      	<ul class="navbar-nav ms-auto">
 				        	<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
 				        	<li class="nav-item"><a class="nav-link" href="explore.html">Explore the gym</a></li>
-				        	<li class="nav-item"><a class="nav-link active" aria-current="page" href="workout.html">Build your workout</a></li>
-				        	<li class="nav-item"><a class="nav-link" href="contact.html">Join us</a></li>
-                            <!-- add join and classes here-->
+				        	<li class="nav-item"><a class="nav-link" href="workout.html">Build your workout</a></li>
+							<li class="nav-item"><a class="nav-link" href="join.html">Join us</a></li>
+							<li class="nav-item"><a class="nav-link active" aria-current="page" href="classes.html">Book a class</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+
+							<!-- add join and classes here-->
 				      	</ul>	
 			  		</div>
 			  	</div>	
@@ -100,13 +103,16 @@
 			
 
 			<section class = "booking">
-				<form id = "bookingForm">
+				<form id = "bookingForm" onsubmit="checkForm(event)" novalidate>
 					<label for = "Selected Class">Class</label>
 						<input type ="text" id ="selectedClass" placeholder="Click a class below" readonly>
+						<span id="classError"></span>
 					<label for = "name">Name</label>
 						<input type ="text" id = "name" name = "name" required>
+						<span id="nameError"></span>
 					<label for="email">Email</label>
 						<input type = "email" id = "email" name =email required>
+						<span id="emailError"></span>
 					<button type="submit"> Book Now</button>
 				</form>
 			<p id = "bookingMessage"></p>
