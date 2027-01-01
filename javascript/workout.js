@@ -1,60 +1,60 @@
-//Excercise List
+//exercise List
 
 const exercises = [
 
-	//Core Excercises
-	{ id: "air-bike", name: "Air Bike", group: "Core", image: "../images/excercises/abs/airBike.gif" },
-	{ id: "altheel-touch", name: "Alt Heel Touch", group: "Core", image: "../images/excercises/abs/altHeelTouch.gif" },
-	{ id: "bandseated-twist", name: "Band Seated Twist", group: "Core", image: "../images/excercises/abs/bandSeatedTwist.gif" },
-	{ id: "side-bend", name: "Side Bend", group: "Core", image: "../images/excercises/abs/sideBend.gif" },
-	{ id: "sit-up", name: "Sit Up", group: "Core", image: "../images/excercises/abs/sitUp.gif" },
-	{ id: "arsmOver-situp", name: "Arms Over Sit Up", group: "Core", image: "../images/excercises/abs/armsOverheadFullSitUp.gif" },
+	//Core exercises
+	{ id: "air-bike", name: "Air Bike", group: "Core", image: "../images/exercises/abs/airBike.gif" },
+	{ id: "altheel-touch", name: "Alt Heel Touch", group: "Core", image: "../images/exercises/abs/altHeelTouch.gif" },
+	{ id: "bandseated-twist", name: "Band Seated Twist", group: "Core", image: "../images/exercises/abs/bandSeatedTwist.gif" },
+	{ id: "side-bend", name: "Side Bend", group: "Core", image: "../images/exercises/abs/sideBend.gif" },
+	{ id: "sit-up", name: "Sit Up", group: "Core", image: "../images/exercises/abs/sitUp.gif" },
+	{ id: "arsmOver-situp", name: "Arms Over Sit Up", group: "Core", image: "../images/exercises/abs/armsOverheadFullSitUp.gif" },
 	
-	//Arms Excercises
-	{ id: "barbell-curl", name: "Barbell Curl", group: "Arms", image: "../images/excercises/biceps/barbellCurl.gif" },
-	{ id: "barbell-dragcurl", name: "Barbell Drag Curl", group: "Arms", image: "../images/excercises/biceps/barbellDragCurl.gif" },
-	{ id: "barbell-preachercurl", name: "Barbell Preacher Curl", group: "Arms", image: "../images/excercises/biceps/barbellPreacherCurl.gif" },
-	{ id: "biceps-pullup", name: "Biceps Pull Up", group: "Arms", image: "../images/excercises/biceps/bicepsPullUp.gif" },
-	{ id: "dumbbell-atlbicurl", name: "Dumbbell Atl Biceps Curl", group: "Arms", image: "../images/excercises/biceps/dumbbellAltBicepsCurl.gif" },
-	{ id: "kettle-hangcleam", name: "Kettle Bell Hang Clean", group: "Arms", image: "../images/excercises/biceps/kettlebellDoubleAltHangClean.gif" },
+	//Arms exercises
+	{ id: "barbell-curl", name: "Barbell Curl", group: "Arms", image: "../images/exercises/biceps/barbellCurl.gif" },
+	{ id: "barbell-dragcurl", name: "Barbell Drag Curl", group: "Arms", image: "../images/exercises/biceps/barbellDragCurl.gif" },
+	{ id: "barbell-preachercurl", name: "Barbell Preacher Curl", group: "Arms", image: "../images/exercises/biceps/barbellPreacherCurl.gif" },
+	{ id: "biceps-pullup", name: "Biceps Pull Up", group: "Arms", image: "../images/exercises/biceps/bicepsPullUp.gif" },
+	{ id: "dumbbell-atlbicurl", name: "Dumbbell Atl Biceps Curl", group: "Arms", image: "../images/exercises/biceps/dumbbellAltBicepsCurl.gif" },
+	{ id: "kettle-hangcleam", name: "Kettle Bell Hang Clean", group: "Arms", image: "../images/exercises/biceps/kettlebellDoubleAltHangClean.gif" },
 
 
-	//Cardio Excercises
-	{ id: "burpee", name: "Burpee", group: "Cardio", image: "../images/excercises/cardio/burpee.gif" },
-	{ id: "cycle-crosstrainer", name: "Cycle Cross Trainer", group: "Cardio", image: "../images/excercises/cardio/cycleCrossTrainer.gif" },
-	{ id: "mountain-climber", name: "Mountain Climber", group: "Cardio", image: "../images/excercises/cardio/mountainClimber.gif" },
-	{ id: "puhs-torun", name: "Push to Run", group: "Cardio", image: "../images/excercises/cardio/pushToRun.gif" },
-	{ id: "walking-incline", name: "Incline Walking", group: "Cardio", image: "../images/excercises/cardio/walkingInclineTreadmill.gif" },
+	//Cardio exercises
+	{ id: "burpee", name: "Burpee", group: "Cardio", image: "../images/exercises/cardio/burpee.gif" },
+	{ id: "cycle-crosstrainer", name: "Cycle Cross Trainer", group: "Cardio", image: "../images/exercises/cardio/cycleCrossTrainer.gif" },
+	{ id: "mountain-climber", name: "Mountain Climber", group: "Cardio", image: "../images/exercises/cardio/mountainClimber.gif" },
+	{ id: "puhs-torun", name: "Push to Run", group: "Cardio", image: "../images/exercises/cardio/pushToRun.gif" },
+	{ id: "walking-incline", name: "Incline Walking", group: "Cardio", image: "../images/exercises/cardio/walkingInclineTreadmill.gif" },
 	
 
-	//Back Excercises
-	{ id: "barbell-row", name: "Barbell Row", group: "Back", image: "../images/excercises/upperback/barbellPendlayRow.gif" },
-	{ id: "bodyweight-standing", name: "Bodyweight Standing Row", group: "Back", image: "../images/excercises/upperback/bodyweightStandingRow.gif" },
-	{ id: "cable-seatedrow", name: "Cable Seated Low Row", group: "Back", image: "../images/excercises/upperback/cableLowSeatedRow.gif" },
-	{ id: "dubmbbell-raise", name: "Dumbbell Incline Raise", group: "Back", image: "../images/excercises/upperback/dumbbellInclineRaise.gif" },
-	{ id: "lying-rearRow", name: "Lying Rear Row", group: "Back", image: "../images/excercises/upperback/dumbbellLyingRearDeltRow.gif" },
-	{ id: "reverse-griprow", name: "Reverse Grip Row", group: "Back", image: "../images/excercises/upperback/dumbbellReverseGripRow.gif" },
-	{ id: "front-levereps", name: "Front Lever Reps", group: "Back", image: "../images/excercises/upperback/frontLeverReps.gif" },
+	//Back exercises
+	{ id: "barbell-row", name: "Barbell Row", group: "Back", image: "../images/exercises/upperback/barbellPendlayRow.gif" },
+	{ id: "bodyweight-standing", name: "Bodyweight Standing Row", group: "Back", image: "../images/exercises/upperback/bodyweightStandingRow.gif" },
+	{ id: "cable-seatedrow", name: "Cable Seated Low Row", group: "Back", image: "../images/exercises/upperback/cableLowSeatedRow.gif" },
+	{ id: "dubmbbell-raise", name: "Dumbbell Incline Raise", group: "Back", image: "../images/exercises/upperback/dumbbellInclineRaise.gif" },
+	{ id: "lying-rearRow", name: "Lying Rear Row", group: "Back", image: "../images/exercises/upperback/dumbbellLyingRearDeltRow.gif" },
+	{ id: "reverse-griprow", name: "Reverse Grip Row", group: "Back", image: "../images/exercises/upperback/dumbbellReverseGripRow.gif" },
+	{ id: "front-levereps", name: "Front Lever Reps", group: "Back", image: "../images/exercises/upperback/frontLeverReps.gif" },
 
 
-	//Pectorals excercise
-	{ id: "archer-pushup", name: "Archer Push Up", group: "Chest", image: "../images/excercises/pecs/archerPushUp.gif" },
-	{ id: "bench-press", name: "Bench Press", group: "Chest", image: "../images/excercises/pecs/barbellBenchPress.gif" },
-	{ id: "cable-lowfly", name: "Cable Low Fly", group: "Chest", image: "../images/excercises/pecs/cableLowFly.gif" },
-	{ id: "lying-hammerpress", name: "Lying Hammer Press", group: "Chest", image: "../images/excercises/pecs/dumbbellLyingHammerPress.gif" },
-	{ id: "pushup-stabball", name: "Push Up Ball", group: "Chest", image: "../images/excercises/pecs/pushUpStabilityBall.gif" }
+	//Pectorals exercise
+	{ id: "archer-pushup", name: "Archer Push Up", group: "Chest", image: "../images/exercises/pecs/archerPushUp.gif" },
+	{ id: "bench-press", name: "Bench Press", group: "Chest", image: "../images/exercises/pecs/barbellBenchPress.gif" },
+	{ id: "cable-lowfly", name: "Cable Low Fly", group: "Chest", image: "../images/exercises/pecs/cableLowFly.gif" },
+	{ id: "lying-hammerpress", name: "Lying Hammer Press", group: "Chest", image: "../images/exercises/pecs/dumbbellLyingHammerPress.gif" },
+	{ id: "pushup-stabball", name: "Push Up Ball", group: "Chest", image: "../images/exercises/pecs/pushUpStabilityBall.gif" }
 
 ];
 
 /*********************************************
 
-Function ShowExcercises creates div on the html by adding information to the variable COL , an empty box.
+Function Showexercises creates div on the html by adding information to the variable COL , an empty box.
 
 the ${ } , insert values into it by accesisng the [i] element on the previously declare list and accesing the element inside
 
 for i=0, i.name will return Air bike, and everything related to the object airbike in the list thats been accessed.
 
-each excercise added to th elist will be appended to th ehtml and later on shown in the website.
+each exercise added to th elist will be appended to th ehtml and later on shown in the website.
  
 **********************************************/
 
@@ -64,9 +64,9 @@ const planMessage = document.getElementById("planMessage");
 const buttons = document.querySelectorAll("#filterButtons button");
 
 let plan = [];          // the customer plan
-let currentList = [];   // current excercises on screen
+let currentList = [];   // current exercises on screen
 
-//check if an excercise was already picked for the plan
+//check if an exercise was already picked for the plan
 function inPlan(id) {
 	for (let i = 0; i < plan.length; i++) {
 		if (plan[i].id === id) {
@@ -96,7 +96,7 @@ function showExercises(list) {
 		// add button 
 		const addButton = col.querySelector(".add-button");
 
-		// checks that no more than 6 excercises are selected and give feedback about the max capacity
+		// checks that no more than 6 exercises are selected and give feedback about the max capacity
 		if (inPlan(list[i].id)) {
 			addButton.textContent = "Added";
 			addButton.className = "btn btn-sm added-button";
@@ -106,7 +106,7 @@ function showExercises(list) {
 			addButton.disabled = true;
 		}
 
-		//find the button in the card and add the excercise, with default 3 sets of 10
+		//find the button in the card and add the exercise, with default 3 sets of 10
 		addButton.addEventListener("click", function () {
 			addToPlan(list[i], 3, 10);
 		});
@@ -118,7 +118,7 @@ function showExercises(list) {
 showExercises(exercises);
 
 
-// adding excercises to a plan
+// adding exercises to a plan
 function addToPlan(exercise, sets, reps) {
 	if (inPlan(exercise.id)) {
 		return;
@@ -131,7 +131,7 @@ function addToPlan(exercise, sets, reps) {
 	showPlan();
 }
 
-// show the current plan while excercises are added or removed
+// show the current plan while exercises are added or removed
 function showPlan() {
 	planList.innerHTML = "";
 
@@ -182,7 +182,7 @@ function showPlan() {
 	showExercises(currentList);   
 }
 
-// Filtering excercises
+// Filtering exercises
 for (let i = 0; i < buttons.length; i++) {
 	buttons[i].addEventListener("click", function () {
 		const group = buttons[i].dataset.group;

@@ -121,6 +121,7 @@ Main area Home Page and footer
 .facility-card {
   background-color: transparent;
   border: 1px solid var(--orange);
+  color: var(--warm-white);
   overflow: hidden;
 }
 
@@ -133,9 +134,8 @@ Main area Home Page and footer
   padding: 2.5rem 0;
   background-color: var(--black);
 }
-
-.why-title {
-  color: #f5f1ea;  
+.section h3.why-title {
+  color: var(--warm-white);  
   font-size: 1.25rem;
 }
 
@@ -176,6 +176,17 @@ CSS for the other pages, smaller header than main page
   margin-top: 1rem;
 }
 
+.tour-thumb {
+  padding: 0;
+  border: 2px solid var(--orange);
+  background: none;
+}
+
+.tour-thumb img {
+  width: 90px;
+  height: 60px;
+  object-fit: cover;
+}
 
 /********** Jump button *************/
 
@@ -208,11 +219,6 @@ CSS for the other pages, smaller header than main page
   object-fit: contain;
   background-color: #ffffff;
 }
-
-.facility-card {
-  color: var(--warm-white);
-}
-
 
 .added-button,
 .added-button:disabled {
@@ -280,7 +286,8 @@ CSS for the other pages, smaller header than main page
 .joinPage .question{
   font-weight: bolder;
 }
-input{
+
+.joinPage input{
   width: 50%;
 }
 
